@@ -1,0 +1,6 @@
+.navbar { position: sticky; top: 0; z-index: 10; background: var(--bg); border-bottom: 1px solid var(--line); }
+.navbar nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem 1rem; padding-block: 0.9rem; }
+.navbar ul { display: flex; gap: 1.25rem; }
+.navbar a { color: var(--ink); text-decoration: none; }
+.navbar a:hover { color: var(--accent); }
+.navbar .navbar-name { font-weight: 800; }
