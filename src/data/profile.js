@@ -4,10 +4,11 @@ export const profile = {
   focus: 'Desarrolladora en formación, con interés en frontend y backend.',
   summary: 'Estudio Ingeniería Informática en la FIUBA y busco mi primera experiencia en tecnología. Participé en proyectos académicos en equipo, rotando entre distintas tareas.',
   interests: 'Me interesan el frontend y el backend, y quiero seguir aprendiendo.',
+  email: 'danicamore4@gmail.com',
   github: 'https://github.com/DanicaMoree',
   linkedin: 'https://www.linkedin.com/in/danica-more-b58584274/',
   cv: '', // '/cv.pdf'
-    skills: {
+  skills: {
     Lenguajes: ['Java', 'JavaScript', 'Python', 'C', 'C++', 'Rust', 'Elixir'],
     'Web y backend': ['HTML', 'CSS', 'Spring Boot', 'Thymeleaf', 'API REST', 'React'],
     'Bases de datos': ['PostgreSQL', 'H2'],

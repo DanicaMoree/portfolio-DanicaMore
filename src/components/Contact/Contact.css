@@ -1,0 +1,2 @@
+.contact-email { font-size: clamp(1.3rem, 5vw, 2.5rem); font-weight: 600; }
+.contact-links { display: flex; gap: 1.25rem; margin-top: 1.5rem; }
