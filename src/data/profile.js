@@ -18,3 +18,22 @@ export const profile = {
     'Desarrollo Web Full Stack, Fundación Pescar (en curso)',
   ],
 };
+export const projects = [
+  {
+    title: 'GameMatch',
+    status: 'En desarrollo',
+    problem: 'Ayuda a un grupo a decidir a qué jugar según dónde está, cuántos son y sus preferencias.',
+    contribution: 'Desarrollé el registro y acceso de bares y la calificación de juegos, trabajé en el rediseño de la interfaz y escribí pruebas automatizadas.',
+    stack: ['Java', 'Spring Boot', 'Thymeleaf', 'JavaScript', 'CSS'],
+  },
+  {
+    title: 'LiveCom',
+    problem: 'Chat en tiempo real con conversaciones privadas y grupales, y entrega de mensajes pendientes.',
+    stack: ['Elixir', 'React', 'WebSocket'],
+  },
+  {
+    title: 'PSA Marketing',
+    problem: 'Gestiona campañas y contactos comerciales para medir qué resultados genera cada campaña.',
+    stack: ['Java', 'Spring Boot', 'PostgreSQL', 'API REST', 'Cucumber'],
+  },
+];
