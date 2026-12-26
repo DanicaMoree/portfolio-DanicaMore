@@ -45,62 +45,11 @@ body {
   position: relative;
 }
 
-/* Fondo abstracto con luces violetas */
-body::before,
-body::after {
-  content: '';
+/* Fondo de cuadrícula (Shape Grid) */
+.background {
   position: fixed;
+  inset: 0;
   z-index: -1;
-  pointer-events: none;
-  border-radius: 50%;
-  filter: blur(90px);
-  opacity: 0.5;
-}
-
-body::before {
-  width: 38rem;
-  height: 38rem;
-  top: -14rem;
-  left: -12rem;
-  background: radial-gradient(
-    circle,
-    rgba(149, 108, 203, 0.55),
-    rgba(101, 67, 154, 0.12) 65%,
-    transparent 75%
-  );
-  animation: float-left 18s ease-in-out infinite alternate;
-}
-
-body::after {
-  width: 34rem;
-  height: 34rem;
-  right: -12rem;
-  top: 35%;
-  background: radial-gradient(
-    circle,
-    rgba(185, 154, 229, 0.35),
-    rgba(101, 67, 154, 0.12) 65%,
-    transparent 75%
-  );
-  animation: float-right 22s ease-in-out infinite alternate;
-}
-
-@keyframes float-left {
-  from {
-    transform: translate(0, 0) scale(1);
-  }
-  to {
-    transform: translate(7rem, 5rem) scale(1.15);
-  }
-}
-
-@keyframes float-right {
-  from {
-    transform: translate(0, 0) scale(1);
-  }
-  to {
-    transform: translate(-6rem, -4rem) scale(1.2);
-  }
 }
 
 a {
@@ -211,11 +160,6 @@ h2::after {
 @media (max-width: 600px) {
   .wrap {
     width: min(100% - 2rem, 68rem);
-  }
-
-  body::before,
-  body::after {
-    opacity: 0.3;
   }
 }
 
